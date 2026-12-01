@@ -10,32 +10,25 @@
  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
  
  ## PROCEDURE
- 1.	Open new file and then select sketch icon.
- 2.	Select the plane for sketching. 
- 3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232594-2187c1c1-4e85-437f-99f7-263bb1a3e968.png)
- 4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232771-48e6582d-4410-430a-a9d4-70e400255580.png)
- 
- 5.	Use inspect feature to measure the dimensions of sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232845-1608e574-732c-44b2-9921-39e920b70e2e.png)
- 
- 6.	After finishing the sketch use finish sketch option to finalize the sketch.
- ![image](https://user-images.githubusercontent.com/113594316/198232907-8275f39c-9031-4cf4-b0c4-8eb568e477ab.png)
- 7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232997-7172a35b-79a2-45e4-88a3-5e741b4d90ce.png)
- 
- ![image](https://user-images.githubusercontent.com/113594316/198233011-28615257-fc2b-4c81-852a-49722c948e07.png)
- 
- 
- ## SKETCH
- ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
+ 1. Open Autodesk Fusion 360 software on the computer and sign in using the Autodesk account.
+2. Create a new design by selecting the New Design option from the File menu.
+3. Select the required plane (XY, XZ, or YZ) for drawing the 2D sketch.
+4. Click the Create Sketch option from the toolbar and choose the required plane.
+5. Use the sketch tools such as Line, Rectangle, Circle, Arc, and Polygon to draw the basic shape of the given drawing.
+6. Use the Trim tool to remove unwanted lines and the Extend tool to extend the required lines.
+7. Apply the required dimensions using the Sketch Dimension (D) tool.
+
+8. Enter the specified dimensions for length, width, radius, diameter, and angles to obtain the accurate drawing.
+9. Apply constraints such as Horizontal, Vertical, Coincident, Tangent, and Equal to maintain the correct geometry.
+10. Check the sketch carefully and ensure that all the dimensions match the given drawing.
+11. Click Finish Sketch to complete the 2D sketch.
+12. Save the design using the Save option and enter the required file name.
+13. Export or take a screenshot of the completed sketch for record submission. 
 
  ## OUTPUT
+ <img width="751" height="517" alt="image" src="https://github.com/user-attachments/assets/2db14a53-3eba-4071-80f0-7699eeb6cbe1" />
+ <img width="1182" height="637" alt="image" src="https://github.com/user-attachments/assets/3f2c0dff-13ad-4e17-8dff-240a59feb3db" />
+
  
  
  ## RESULT
